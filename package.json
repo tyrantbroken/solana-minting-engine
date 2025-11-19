@@ -1,0 +1,36 @@
+{
+  "name": "solana-minting-engine",
+  "version": "1.0.0",
+  "description": "A TypeScript-based Solana NFT minting engine using Metaplex Umi and Token Metadata.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "mint": "ts-node src/mint.ts"
+  },
+  "keywords": [
+    "solana",
+    "nft",
+    "metaplex",
+    "umi",
+    "token-metadata",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@metaplex-foundation/umi": "^1.4.1",
+    "@metaplex-foundation/umi-bundle-defaults": "^1.4.1",
+    "@metaplex-foundation/mpl-token-metadata": "^3.4.0",
+    "@solana/web3.js": "^1.0.0",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
